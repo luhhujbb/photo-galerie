@@ -27,6 +27,8 @@ Example `header.json`:
 }
 ```
 
+`pnpm build` preserves existing `dist/config`, `dist/backgrounds`, and `dist/photos` (they are not rewritten from `public/`). Dev (`pnpm dev`) still serves those folders from `public/`.
+
 ## Scripts
 
 | Command | Description |

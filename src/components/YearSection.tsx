@@ -53,13 +53,15 @@ export function YearSection({ year, background, onOpen }: YearSectionProps) {
             </figure>
           ))}
         </div>
-        <button
-          type="button"
-          className="year-section__open"
-          onClick={() => onOpen(year)}
-        >
-          Open gallery
-        </button>
+        {previews.length > 0 && (
+          <button
+            type="button"
+            className="year-section__open"
+            onClick={() => onOpen(year)}
+          >
+            Open gallery
+          </button>
+        )}
       </div>
     </section>
   )
